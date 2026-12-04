@@ -1,0 +1,2 @@
+import Sidebar from "./sidebar";
+export default function AppShell({children}:{children:React.ReactNode}){return <div className="app-layout"><Sidebar/><main className="main-area"><header className="topbar"><div><span className="crumb">Workspace</span><span className="crumb-sep"> / </span><b>My business</b></div><div className="top-actions"><span className="status-dot"/> Demo workspace</div></header><div className="page-content">{children}</div></main></div>}
